@@ -86,7 +86,7 @@ eval = [
 ]
 
 local-llm = [
-    "vllm>=0.4.0;platform_system=='Linux'",
+    "vllm>=0.26.0;platform_system=='Linux'",
     "llama-cpp-python>=0.2.70",
 ]
 
