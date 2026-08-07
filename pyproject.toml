@@ -57,7 +57,7 @@ dependencies = [
     "aiohttp>=3.9.0",
     
     # Utilities
-    "python-dotenv>=1.0.0",
+    "python-dotenv>=1.2.2",
     "tenacity>=8.2.0",
     "structlog>=24.1.0",
     "aiosqlite>=0.20.0",
