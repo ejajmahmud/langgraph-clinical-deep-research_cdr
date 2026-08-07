@@ -82,7 +82,7 @@ dev = [
 ]
 
 eval = [
-    "ragas>=0.1.10",
+    "ragas>=0.4.3",
 ]
 
 local-llm = [
